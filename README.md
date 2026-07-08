@@ -1,6 +1,6 @@
 # CodeAlpha Data Analytics Internship
 
-## Task 3: Data Visualization
+## Task: Data Visualization
 
 ### Objective
 The objective of this task is to visualize the book price dataset using Python. Data visualization helps in understanding data distribution, identifying patterns, and presenting insights effectively.
